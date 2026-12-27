@@ -3844,7 +3844,7 @@
     "descriptionEn": "Research Agent Skills bundle with multi-source literature search and citation tracking, LaTeX/KaTeX document-to-Markdown knowledge base builder, evidence-linked paper reading, an embedded research workbench, and 24 unified MCP tools.",
     "repo": "https://github.com/luffysolution-svg/sanmu-skills",
     "npm": "sanmu-skills",
-    "version": "1.13.0",
+    "version": "1.13.1",
     "category": "knowledge",
     "subcategory": "reading"
   },
